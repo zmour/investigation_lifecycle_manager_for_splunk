@@ -1,0 +1,10 @@
+<nav search_view="search" color="#38BDF8">
+  <view name="overview" default="true" />
+  <view name="filters" />
+  <view name="artifacts" />
+  <view name="split" />
+  <view name="purge" />
+  <view name="confidential" />
+  <view name="guide" />
+  <view name="search" />
+</nav>
